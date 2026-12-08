@@ -1,0 +1,70 @@
+---
+import { Image } from "astro:assets";
+import imagenes from "../data/images.json";
+import "../styles/global.css";
+const images = import.meta.glob<{ default: ImageMetadata }>(
+    "/src/images/*.{jpeg,jpg,png,gif}",
+);
+---
+
+<section class="w-full pt-12 flex flex-col gap-18">
+    <h2 class="text-4xl text-center font-black tracking-tight mb-12 34">
+        Galeria de Imagenes
+    </h2>
+    <div class="galeria">
+        {
+            imagenes.map((item) => {
+                // 2. Buscamos la imagen en el mapa de glob usando la ruta del JSON
+                // Nota: Asegúrate de que la ruta en el JSON coincida con el patrón de glob
+                const imagePath = `/src/images/${item.ruta.split("/").pop()}`;
+
+                return (
+                    <div class="card">
+                        
+                        {/* 3. Usamos el componente Image para optimización automática */}
+                        <Image src={images[imagePath]()} alt={item.imagen} />
+                        <h3>{item.imagen}</h3>
+                        <p>{item.descripcion}</p>
+                    </div>
+                );
+            })
+        }
+    </div>
+</section>
+
+<style>
+    .galeria {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .card {
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        overflow: hidden;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+    }
+
+    .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .card h3 {
+        margin: 10px 0 5px 0;
+    }
+
+    .card p {
+        padding: 0 10px 10px;
+        color: #666;
+    }
+</style>

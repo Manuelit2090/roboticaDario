@@ -1,0 +1,54 @@
+---
+import "../styles/global.css";
+const { titulo } = Astro.props;
+---
+
+<section
+    class="w-full h-9/12 sm:h-[60vh] text-white bg-gradient-to-r from-gray-900 via-blue-900 to-sky-600"
+>
+    <div
+        class="w-full h-full grid grid-rows-3 grid-flow-col gap-0 overflow-hidden relative"
+    >
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div class="w-16 p-20 border border-white m-0"></div>
+        <div
+            class="absolute w-full h-full top-0 left-0 flex flex-col justify-end items-start p-12 bg-black/70 z-10"
+        >
+            <h1 class="text-4xl text-white font-bold">
+                {titulo}
+            </h1>
+
+            <slot />
+        </div>
+    </div>
+</section>

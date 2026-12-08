@@ -1,0 +1,30 @@
+---
+import { getCollection } from "astro:content";
+
+// 1. Obtener todas las entradas de la colección "blog"
+const posts = await getCollection("blog");
+
+// 2. Ordenar los artículos por fecha de forma descendente (del más reciente al más antiguo)
+const sortedPosts = posts.sort(
+    (a, b) =>
+        new Date(b.data.pubDate).valueOf() - new Date(a.data.pubDate).valueOf(),
+);
+
+// 3. Obtener el último artículo publicado (el primero en la lista ordenada)
+const latestPost = sortedPosts[0];
+---
+
+{
+    latestPost ? (
+        <article class="my-4 p-4 border-b-2 border-b-blue-500 rounded-lg shadow-md bg-white dark:bg-gray-800 hover:translate-y-0.5 transition-transform duration-300">
+            <div class="flex flex-col gap-4 ">
+                <p class="text-sm">Si te gusto este articulo puedes leer este</p>
+                <h3 >
+                    <a href={`/blog/${latestPost}`}>{latestPost.data.title}</a>
+                </h3>
+            </div>
+        </article>
+    ) : (
+        <p>No hay artículos publicados.</p>
+    )
+}

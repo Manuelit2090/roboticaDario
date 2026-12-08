@@ -1,0 +1,42 @@
+---
+import "../styles/global.css";
+import { Image } from "astro:assets";
+import educacionLogo from "../images/icons8-educación-48.png";
+import roboticaLogo from "../images/icons8-robótica-48.png";
+import creatividadLogo from "../images/icons8-creatividad-48.png";
+---
+
+<section class="flex justify-center p-8 mb-6">
+    <div class="flex flex-col align-start">
+        <h2 class="text-4xl font-bold mb-12 text-justify">Nuestro Enfoque</h2>
+
+        <div class="flex flex-col sm:flex-row w-full gap-8 sm:gap-3">
+            <div class="flex flex-col justify-start gap-3 mr-8">
+                <div class="w-fit rounded-full overflow-hidden bg-link p-2">
+                    <Image src={educacionLogo} alt="Educación" />
+                </div>
+                <h3 class="font-bold">Transformar la educación</h3>
+                <p>Transformarla educación a travez de la robotica</p>
+            </div>
+            <div class="flex flex-col justify-start gap-3 mr-8">
+                <div class="w-fit rounded-full overflow-hidden bg-link p-2">
+                    <Image src={roboticaLogo} alt="Robotica" />
+                </div>
+
+                <h3 class="font-bold">Enseñar la robotica</h3>
+                <p>Enseñar la robotica de manera didactica y divertida.</p>
+            </div>
+            <div class="flex flex-col justify-start gap-3">
+                <div class="w-fit rounded-full overflow-hidden bg-link p-2">
+                    <Image src={creatividadLogo} alt="Creatividad" />
+                </div>
+
+                <h3 class="font-bold">Promover la Creatividad</h3>
+                <p>
+                    Promover la creatividad mediante el pensamiento logico y
+                    creativo
+                </p>
+            </div>
+        </div>
+    </div>
+</section>

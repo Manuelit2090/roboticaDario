@@ -1,0 +1,87 @@
+---
+import "../styles/global.css";
+// 1. Importa tus imágenes directamente
+---
+
+<section class="flex flex-col">
+    <h2 class="text-4xl font-black tracking-tight mb-12 text-justify">
+        Competencias
+    </h2>
+    <div
+        class="w-full grid grid-col-flow grid-row-flow sm:grid-cols-3 sm:grid-rows-1 border border-black rounded-br-lg rounded-tl-lg overflow-hidden shadow"
+    >
+        <div
+            class="h-auto sm:h-[32vw] brightness-80 sm:hover:brightness-100 transition bg-no-repeat bg-cover bg-center imageCompetencias1"
+        >
+            <div
+                class="p-12 sm:p-6 flex flex-col justify-between w-full h-full group hover:bg-blue-600/40 hover:backdrop-blur-sm transition"
+            >
+                <p
+                    class="text-sky-300 uppercase text-2xl mb-4 p-2 bg-black/70 rounded-2xl w-fit"
+                >
+                    RoboJam 2025
+                </p>
+                <div
+                    class="text-white font-2xl translate-x-[-150%] group-hover:last:translate-x-[0%] transition"
+                    id="primer_elemento"
+                >
+                    <h3>Tercer Lugar</h3>
+                    <p>
+                        Participamos en Robojam 2025 en las categorias
+                        SkillDrive y Stackin donde conseguimos en Stackin el
+                        tercer lugar
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div
+            class="h-auto sm:h-[32vw] imageCompetencias2 brightness-80 sm:hover:brightness-100 transition bg-no-repeat bg-cover bg-center overflow-hidden"
+        >
+            <div
+                class="p-12 sm:p-6 flex flex-col justify-between w-full h-full group hover:bg-fuchsia-600/40 hover:backdrop-blur-sm transition"
+            >
+                <p
+                    class="text-sky-300 uppercase text-2xl mb-4 p-2 bg-black/70 rounded-2xl w-fit"
+                >
+                    Envigado Semana STEM
+                </p>
+                <div
+                    class="text-white font-2xl translate-x-[-150%] group-hover:last:translate-x-[0%] transition duration-500"
+                    id="segundo_elemento"
+                >
+                    <h3>Mención de honor</h3>
+                    <p>
+                        Obtuvimos en esta competencia una mención por tener el
+                        mejor tiempo en el recorrido del robot
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div
+            class="h-auto sm:h-[32vw] imageCompetencias3 brightness-80 sm:hover:brightness-100 transition bg-no-repeat bg-cover bg-center overflow-hidden"
+        >
+            <div
+                class="p-12 sm:p-6 flex flex-col justify-between w-full h-full group hover:bg-sky-600/40 hover:backdrop-blur-sm transition duration-500"
+            >
+                <p
+                    class="text-sky-300 uppercase text-2xl mb-4 p-2 bg-black/70 rounded-2xl w-fit"
+                >
+                    RoboJam 2024
+                </p>
+                <div
+                    class="text-white font-2xl p-2 translate-x-[-150%] group-hover:last:translate-x-[0%] transition duration-500"
+                    id="tercer_elemento"
+                >
+                    <h3>Aprendizaje</h3>
+                    <p>
+                        Participamos en este evento en la categoria SkilDrive y
+                        aunque no clasificamos no sirvio de experencia para
+                        futuras competencias
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
